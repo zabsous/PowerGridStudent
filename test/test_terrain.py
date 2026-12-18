@@ -15,8 +15,6 @@ class TestTerrain(unittest.TestCase):
         self.assertEqual(t[1][2], Case.OBSTACLE)
         self.assertEqual(t[2][10], Case.CLIENT)
         self.assertEqual(t[9][17], Case.ENTREE)
-        self.fail()
-
     def test_get_entree(self):
         t = Terrain()
         t.cases = [
